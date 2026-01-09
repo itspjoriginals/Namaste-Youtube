@@ -4,6 +4,8 @@ export const YT_LOGO = 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b
 
 export const USER_ICON = 'https://img.freepik.com/premium-vector/user-icon-vector_1272330-86.jpg';
 
+export const LIVE_CHAT_COUNT =25;
+
 const API_KEY = process.env.REACT_APP_GOOGLE_API_KEY;
 
 export const YOUTUBE_VIDEO_URL =
